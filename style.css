@@ -1257,3 +1257,20 @@ footer {
 
 }
 
+
+/* HERO SECTION - WITHOUT PROFILE CARD */
+
+.hero {
+    grid-template-columns: 1fr;
+}
+
+.hero-content {
+    max-width: 850px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+.hero-visual {
+    display: none;
+}
+
